@@ -1,5 +1,5 @@
 """
-File: trucspref.py
+File: top1_konbini.py
 Author: Aziz Kouyate
 Date: Someday at 02 AM
 Section: 32
@@ -123,10 +123,3 @@ if __name__ == '__main__':
     
     print(f"\nYour Top1 is {gagnant}!!!\n")
     
-
-#Fais un truc avec des stats. Genre 100% des fois
-# que le hobby prefere etait demande, c'est arrive en final
-
-#Essai de fit tt les fonctions en une seul avec une seule liste. Et utilise %2 pour les choix
-
-
